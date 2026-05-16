@@ -1,0 +1,31 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Local runtime state (should never be committed)
+*.sqlite
+*.evidence.json
+logs/
+J14_Figures_Raw/
+J14_Figures_Final/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Secrets
+.env
+.env.local
+*.pem
+*.key

@@ -1,0 +1,37 @@
+# J14 Helix Daemon — configuration template
+# Copy or rename to: ~/.helix/helix.config.toml
+# Then edit the paths and toggles below to match your installation.
+
+# Folders the daemon watches for new artefacts. Files dropped here (or by
+# the j14-openai MCP server) are automatically run through the paved-road
+# tool and the CAE Build Gate.
+watched_folders = [
+    "~/J14_Figures_Raw",
+    # Add more folders here if you want multiple intake points, e.g.:
+    # "~/Library/Mobile Documents/com~apple~CloudDocs/J14_Inbox",
+    # "~/Desktop/J14_Inbox",
+]
+
+# Where finalised artefacts land (post-process complete, CAE-passed).
+final_folder = "~/J14_Figures_Final"
+
+# Path to the paved-road tool. After running helix-install.sh this is:
+paved_road_tool = "~/.helix/idp/j14_figure_postprocess.py"
+
+# Artefact-class classification regex. The daemon uses the basename of every
+# new PNG to decide which paved-road mode to run.
+# EA figures → ea_shield_composite mode (canonical shield + lockup + copyright + IP metadata)
+# ASF/IO figures → asf_io_inline mode (no shield, copyright + IP metadata)
+ea_figure_pattern  = "^(EA[-_]?\\d{1,2})"
+asf_figure_pattern = "^(ASF[-_]?\\d{1,2})"
+io_figure_pattern  = "^(IO[-_]?\\d{1,2})"
+
+# Show a macOS desktop notification on every dispatch (pass or refusal).
+macos_notifications = true
+
+# Optional: post to a Slack incoming-webhook URL on every CAE refusal.
+# Useful for team-mode operation where the Brand Custodian (Checker role) needs to know.
+# slack_webhook_url = "https://hooks.slack.com/services/T.../B.../..."
+
+# Optional: post to a Microsoft Teams webhook instead. Same pattern.
+# teams_webhook_url = "https://outlook.office.com/webhook/..."
