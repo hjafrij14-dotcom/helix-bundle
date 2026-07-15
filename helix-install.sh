@@ -133,10 +133,10 @@ install_file() {
 
 install_file "$SCRIPT_DIR/j14_helix_daemon.py"        "$HELIX_HOME/j14_helix_daemon.py"        "daemon"
 install_file "$SCRIPT_DIR/j14_openai_mcp.py"          "$HELIX_HOME/j14_openai_mcp.py"          "MCP server"
-install_file "$SCRIPT_DIR/../cae/j14_cae_fitness.py"  "$HELIX_HOME/cae/j14_cae_fitness.py"     "CAE library"
-install_file "$SCRIPT_DIR/../idp/j14_figure_postprocess.py" "$HELIX_HOME/idp/j14_figure_postprocess.py" "paved-road"
-install_file "$SCRIPT_DIR/../idp/j14_batch_validate.py"     "$HELIX_HOME/idp/j14_batch_validate.py"     "batch validator"
-install_file "$SCRIPT_DIR/../aie/J14_AIE_Bundle_REV_B.md"   "$HELIX_HOME/aie/J14_AIE_Bundle_REV_B.md"   "AIE bundle"
+install_file "$SCRIPT_DIR/cae/j14_cae_fitness.py"  "$HELIX_HOME/cae/j14_cae_fitness.py"     "CAE library"
+install_file "$SCRIPT_DIR/idp/j14_figure_postprocess.py" "$HELIX_HOME/idp/j14_figure_postprocess.py" "paved-road"
+install_file "$SCRIPT_DIR/idp/j14_batch_validate.py"     "$HELIX_HOME/idp/j14_batch_validate.py"     "batch validator"
+install_file "$SCRIPT_DIR/aie/J14_AIE_Bundle_REV_B.md"   "$HELIX_HOME/aie/J14_AIE_Bundle_REV_B.md"   "AIE bundle"
 
 chmod +x "$HELIX_HOME/j14_helix_daemon.py" "$HELIX_HOME/j14_openai_mcp.py" 2>/dev/null || true
 
